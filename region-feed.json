@@ -1,0 +1,19 @@
+{
+  "events": [
+    { "id": "mvp:silent-classic-night-2026-12-12", "title": "The Silent Classic Night – Best of … die Zweite", "start": "2026-12-12 20:00", "time_known": true,
+      "venue": "Kathrin-Türks-Halle", "street": "Platz d’Agen 4", "zip": "46535", "city": "Dinslaken", "lat": 51.5624926, "lng": 6.7327979,
+      "category": "Musik", "url": "https://www.mvp.de/oberhausen/veranstaltungen/the-silent-classic-night-best-of-die-zweite-dinslaken/", "source_name": "mvp.de" },
+    { "id": "regioactive:buch-des-lichts-on-ice-2026-12-05", "title": "Das magische Buch des Lichts – Weihnachts-Musical on Ice", "start": "2026-12-05 13:00", "time_known": true,
+      "venue": "Eissporthalle Dinslaken", "street": "Luisenstraße", "zip": "46537", "city": "Dinslaken", "lat": 51.5748849, "lng": 6.7353044,
+      "category": "Familie", "url": "https://www.regioactive.de/musical/das-magische-buch-des-lichts-ein-zauberhaftes-weihnachts-musical-on-ice-dinslaken-eissporthalle-2026-12-05-tickets-WpghnsmWS8", "source_name": "regioactive.de" },
+    { "id": "eventfinder:ben-mueller-papala-2026-12-04", "title": "Ben Müller – Jahresabschluss-Konzert", "start": "2026-12-04 20:00", "time_known": true,
+      "venue": "Papala-Pub 2.0", "street": "Bahnhofstraße 94", "zip": "46562", "city": "Voerde", "lat": 51.5976904, "lng": 6.6880546,
+      "category": "Musik", "url": "https://www.eventfinder.de/veranstaltungen-huenxe.php", "source_name": "eventfinder.de" },
+    { "id": "songkick:peter-orloff-kth-2026-12-19", "title": "Peter Orloff", "start": "2026-12-19 00:00", "time_known": false,
+      "venue": "Kathrin-Türks-Halle", "street": "Platz d’Agen 4", "zip": "46535", "city": "Dinslaken", "lat": 51.5624926, "lng": 6.7327979,
+      "category": "Musik", "url": "https://www.songkick.com/de/concerts/43091887-die-nacht-der-5-tenore-at-kathrinturkshalle", "source_name": "songkick.com" },
+    { "id": "songkick:nacht-der-5-tenoere-kth-2027-01-03", "title": "Die Nacht der 5 Tenöre", "start": "2027-01-03 00:00", "time_known": false,
+      "venue": "Kathrin-Türks-Halle", "street": "Platz d’Agen 4", "zip": "46535", "city": "Dinslaken", "lat": 51.5624926, "lng": 6.7327979,
+      "category": "Musik", "url": "https://www.songkick.com/de/concerts/43091887-die-nacht-der-5-tenore-at-kathrinturkshalle", "source_name": "songkick.com" }
+  ]
+}
